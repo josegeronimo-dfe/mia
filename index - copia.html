@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+
+<title>LOGIN</title>
+
+<style>
+
+body{
+background:#1e1e1e;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.login{
+background:white;
+padding:30px;
+width:300px;
+border-radius:10px;
+text-align:center;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+width:95%;
+padding:10px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:darkblue;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login">
+
+<h2>INICIAR SESIÓN</h2>
+
+<input type="text"
+id="usuario"
+placeholder="Usuario">
+
+<input type="password"
+id="contraseña"
+placeholder="Contraseña">
+
+<button onclick="entrar()">
+Entrar
+</button>
+
+<p id="error" style="color:red;"></p>
+
+</div>
+
+<script>
+
+function entrar(){
+
+let usuario =
+document.getElementById("usuario").value;
+
+let contraseña =
+document.getElementById("contraseña").value;
+
+if(usuario == "Victor604"
+&& contraseña == "V!ctor_2026#WEB"){
+
+window.location =
+"QUE ES.HTML";
+
+}else{
+
+document.getElementById("error")
+.innerHTML =
+"Datos incorrectos";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
